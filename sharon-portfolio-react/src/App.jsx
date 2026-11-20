@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import {
   ArrowDown, ArrowUpRight, Code2, Database, Github, Menu, X,
   Braces, Layers3, Server, Terminal, GraduationCap, Lightbulb,
-  Mail, MapPin, Sparkles, Workflow
+  Mail, MapPin, Sparkles, Workflow, Library
 } from "lucide-react";
 
 const skills = [
@@ -35,17 +35,28 @@ const skills = [
 const projects = [
   {
     number: "01",
+    type: "JAVA · BACKEND · LIVE",
+    name: "Digital Library System",
+    tagline: "A Spring Boot app, live on the web.",
+    description:
+      "A Spring Boot backend for a digital library system, with its data stored in a MySQL-compatible TiDB Cloud database and deployed live on Render.",
+    tags: ["Java", "Spring Boot", "TiDB", "Render"],
+    icon: Library,
+    url: "https://reedeen.onrender.com",
+    featured: true
+  },
+  {
+    number: "02",
     type: "EDTECH · PRODUCT",
     name: "Edvimia",
     tagline: "Helping schools stay connected and organised.",
     description:
       "A school management product concept designed to help schools communicate with parents, share announcements, reduce paper-based records, and keep track of school operations.",
     tags: ["Education", "Product thinking", "School operations"],
-    icon: GraduationCap,
-    featured: true
+    icon: GraduationCap
   },
   {
-    number: "02",
+    number: "03",
     type: "JAVA · BACKEND",
     name: "Crate",
     tagline: "A playlist manager.",
@@ -55,7 +66,7 @@ const projects = [
     icon: Layers3
   },
   {
-    number: "03",
+    number: "04",
     type: "API · DATABASES",
     name: "SessionFlow",
     tagline: "Fitness class booking API.",
@@ -65,7 +76,7 @@ const projects = [
     icon: Code2
   },
   {
-    number: "04",
+    number: "05",
     type: "CAPSTONE · DESIGN THINKING",
     name: "Driver-first ride-hailing",
     tagline: "Rethinking the economics of a ride.",
@@ -213,8 +224,21 @@ function App() {
             <div className="project-grid">
               {projects.map(project => {
                 const Icon = project.icon;
+                const Card = project.url ? "a" : "article";
+                const linkProps = project.url
+                  ? {
+                      href: project.url,
+                      target: "_blank",
+                      rel: "noopener noreferrer",
+                      "aria-label": `Open ${project.name} (opens in a new tab)`
+                    }
+                  : {};
                 return (
-                  <article className={`project-card ${project.featured ? "project-featured" : ""}`} key={project.number}>
+                  <Card
+                    className={`project-card ${project.featured ? "project-featured" : ""} ${project.url ? "project-link" : ""}`}
+                    key={project.number}
+                    {...linkProps}
+                  >
                     <div className="project-top"><span>PROJECT / {project.number}</span><span className="project-type">{project.type}</span></div>
                     <div className="project-icon"><Icon size={22} /></div>
                     <h3>{project.name}</h3>
@@ -224,7 +248,7 @@ function App() {
                       <div className="tag-list">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
                       <ArrowUpRight className="project-arrow" size={19} />
                     </div>
-                  </article>
+                  </Card>
                 );
               })}
             </div>
