@@ -53,7 +53,9 @@ const projects = [
     description:
       "A school management product concept designed to help schools communicate with parents, share announcements, reduce paper-based records, and keep track of school operations.",
     tags: ["Education", "Product thinking", "School operations"],
-    icon: GraduationCap
+    icon: GraduationCap,
+    url: "https://edvimia-v-2.replit.app",
+    featured: true
   },
   {
     number: "03",
