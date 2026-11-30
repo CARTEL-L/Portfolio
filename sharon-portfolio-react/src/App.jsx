@@ -58,16 +58,6 @@ const projects = [
     featured: true
   },
   {
-    number: "03",
-    type: "JAVA · BACKEND",
-    name: "Crate",
-    tagline: "A playlist manager.",
-    description:
-      "A Spring Boot learning project focused on playlist domain modelling, application data, and practising data transfer to organize playlist.",
-    tags: ["Java", "Spring Boot", "PostgreSQL"],
-    icon: Layers3
-  },
-  {
     number: "04",
     type: "API · DATABASES",
     name: "Forge-Fitness",
@@ -78,6 +68,16 @@ const projects = [
     icon: Code2,
     url: "https://session-flow-three.vercel.app/signup.html",
     featured: true
+  },
+  {
+    number: "03",
+    type: "JAVA · BACKEND",
+    name: "Crate",
+    tagline: "A playlist manager.",
+    description:
+      "A Spring Boot learning project focused on playlist domain modelling, application data, and practising data transfer to organize playlist.",
+    tags: ["Java", "Spring Boot", "PostgreSQL"],
+    icon: Layers3
   },
   {
     number: "05",
