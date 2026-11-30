@@ -63,8 +63,8 @@ const projects = [
     name: "Forge-Fitness",
     tagline: "Fitness class booking API.",
     description:
-      "A backend project for managing users, authentication, fitness sessions, and bookings using FastAPI and MySQL.",
-    tags: ["Python", "FastAPI", "MySQL"],
+      "A backend project for managing users, authentication, fitness sessions, and bookings using FastAPI, MySQL and React.",
+    tags: ["Python", "FastAPI", "MySQL", "React"],
     icon: Code2,
     url: "https://session-flow-three.vercel.app/signup.html",
     featured: true
