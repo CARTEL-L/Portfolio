@@ -47,7 +47,7 @@ const projects = [
   },
   {
     number: "02",
-    type: "EDTECH · PRODUCT",
+    type: "EDTECH · PRODUCT · LIVE",
     name: "Edvimia",
     tagline: "Helping schools stay connected and organised.",
     description:
@@ -63,19 +63,21 @@ const projects = [
     name: "Crate",
     tagline: "A playlist manager.",
     description:
-      "A Spring Boot learning project focused on playlist domain modelling, application data, and practising service and request/response design with PostgreSQL.",
+      "A Spring Boot learning project focused on playlist domain modelling, application data, and practising data transfer to organize playlist.",
     tags: ["Java", "Spring Boot", "PostgreSQL"],
     icon: Layers3
   },
   {
     number: "04",
     type: "API · DATABASES",
-    name: "SessionFlow",
+    name: "Forge-Fitness",
     tagline: "Fitness class booking API.",
     description:
       "A backend project for managing users, authentication, fitness sessions, and bookings using FastAPI and MySQL.",
     tags: ["Python", "FastAPI", "MySQL"],
-    icon: Code2
+    icon: Code2,
+    url: "https://session-flow-three.vercel.app/signup.html",
+    featured: true
   },
   {
     number: "05",
